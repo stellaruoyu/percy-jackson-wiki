@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Wooded summer camp on the Long Island coast</title>
+  <desc id="desc">An original illustrated landscape with wooden cabins among pine trees, a walking path, beach grass, and blue water along the shore.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dbe9e8"/><stop offset="1" stop-color="#f4e8c9"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#5b9296"/><stop offset="1" stop-color="#2d6571"/></linearGradient>
+    <linearGradient id="meadow" x2="0" y2="1"><stop stop-color="#91aa74"/><stop offset="1" stop-color="#526f4d"/></linearGradient>
+    <linearGradient id="cabin" x2="0" y2="1"><stop stop-color="#c98b54"/><stop offset="1" stop-color="#9c5d3f"/></linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#203a38" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="1200" height="650" fill="url(#sky)"/>
+  <circle cx="978" cy="117" r="54" fill="#e9b96b" opacity=".88"/>
+  <g fill="#fffdf6" opacity=".8">
+    <path d="M159 128c8-22 42-28 58-7 20-13 48 2 45 25H143c-1-9 5-16 16-18z"/>
+    <path d="M734 93c7-17 32-22 45-6 16-10 38 1 36 19H720c0-7 5-12 14-13z"/>
+  </g>
+  <path d="M0 321c132-28 236-18 345-1 127 20 224 12 340-6 149-24 326-16 515 9v108H0z" fill="#8aab9c"/>
+  <path d="M0 359c142-27 252-12 383 5 133 17 241 2 374-16 157-21 302-10 443 12v99H0z" fill="#678d79"/>
+  <path d="M0 419c186-33 354-19 489-2 140 18 272 4 410-11 112-13 211-4 301 13v231H0z" fill="url(#sea)"/>
+  <path d="M0 414c190-32 347-18 497-1 143 17 278 3 415-12 111-12 207-3 288 12" fill="none" stroke="#d4e7d8" stroke-width="7" opacity=".86"/>
+  <g fill="none" stroke="#b7d4cf" stroke-width="4" stroke-linecap="round" opacity=".72">
+    <path d="M756 478c68-9 115-7 169 0"/><path d="M895 516c72-8 123-6 185 1"/><path d="M671 557c62-6 100-4 149 2"/><path d="M100 504c53-5 93-3 131 1"/>
+  </g>
+  <path d="M0 386c177-19 280 23 408 36 156 16 233-22 374-17 121 4 190 32 276 20 57-8 99-20 142-17v115c-108 38-185 26-286 20-148-9-258 23-394 28-190 7-335-24-520 8z" fill="url(#meadow)"/>
+  <path d="M0 529c164-37 291-16 435-1 125 13 247 1 373-13 128-14 260-8 392 21v114H0z" fill="#526b49" opacity=".8"/>
+  <path d="M456 430c23-52 75-83 116-121 39-37 53-76 65-116 8 56-8 97-44 139-33 39-66 70-80 112z" fill="#c9a976" opacity=".94"/>
+  <path d="M490 432c33-46 78-73 111-107 34-35 51-74 64-112" fill="none" stroke="#e1c89b" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <g opacity=".98">
+    <g transform="translate(82 168)"><rect x="47" y="108" width="20" height="187" fill="#76523d"/><path d="M1 129 57 7l56 122z" fill="#31564c"/><path d="M8 180 57 72l49 108z" fill="#3c6957"/><path d="M15 226 57 132l42 94z" fill="#426f59"/></g>
+    <g transform="translate(203 220) scale(.77)"><rect x="47" y="108" width="20" height="187" fill="#76523d"/><path d="M1 129 57 7l56 122z" fill="#31564c"/><path d="M8 180 57 72l49 108z" fill="#3c6957"/><path d="M15 226 57 132l42 94z" fill="#426f59"/></g>
+    <g transform="translate(1010 201) scale(.83)"><rect x="47" y="108" width="20" height="187" fill="#76523d"/><path d="M1 129 57 7l56 122z" fill="#31564c"/><path d="M8 180 57 72l49 108z" fill="#3c6957"/><path d="M15 226 57 132l42 94z" fill="#426f59"/></g>
+    <g transform="translate(1092 237) scale(.62)"><rect x="47" y="108" width="20" height="187" fill="#76523d"/><path d="M1 129 57 7l56 122z" fill="#31564c"/><path d="M8 180 57 72l49 108z" fill="#3c6957"/><path d="M15 226 57 132l42 94z" fill="#426f59"/></g>
+  </g>
+  <g filter="url(#softShadow)">
+    <g transform="translate(359 242)">
+      <path d="M-20 83 112 0l139 83v150H-20z" fill="#8b4e38"/>
+      <path d="m-29 89 141-98 151 98-14 17-137-83L-16 107z" fill="#694335"/>
+      <path d="M-5 104h227v119H-5z" fill="url(#cabin)"/>
+      <path d="M-5 124h227M-5 148h227M-5 172h227M-5 196h227" stroke="#7f4b37" stroke-width="5" opacity=".6"/>
+      <rect x="86" y="145" width="48" height="78" rx="2" fill="#523b32"/><circle cx="124" cy="183" r="3" fill="#e5c17e"/>
+      <rect x="17" y="130" width="46" height="42" fill="#d8e2d5" stroke="#684838" stroke-width="7"/><path d="M40 131v40M18 151h44" stroke="#684838" stroke-width="5"/>
+      <rect x="162" y="130" width="43" height="42" fill="#d8e2d5" stroke="#684838" stroke-width="7"/><path d="M183 131v40M163 151h41" stroke="#684838" stroke-width="5"/>
+      <path d="M94 5v-38h6V3" fill="#6c5140"/><path d="M101-34h42l-20 17h-22z" fill="#bd613e"/>
+      <path d="M-8 222h233" stroke="#523c31" stroke-width="8"/>
+    </g>
+    <g transform="translate(722 295) scale(.74)">
+      <path d="M-20 83 112 0l139 83v150H-20z" fill="#8b4e38"/>
+      <path d="m-29 89 141-98 151 98-14 17-137-83L-16 107z" fill="#694335"/>
+      <path d="M-5 104h227v119H-5z" fill="url(#cabin)"/>
+      <path d="M-5 124h227M-5 148h227M-5 172h227M-5 196h227" stroke="#7f4b37" stroke-width="5" opacity=".6"/>
+      <rect x="86" y="145" width="48" height="78" rx="2" fill="#523b32"/><circle cx="124" cy="183" r="3" fill="#e5c17e"/>
+      <rect x="17" y="130" width="46" height="42" fill="#d8e2d5" stroke="#684838" stroke-width="7"/><path d="M40 131v40M18 151h44" stroke="#684838" stroke-width="5"/>
+      <rect x="162" y="130" width="43" height="42" fill="#d8e2d5" stroke="#684838" stroke-width="7"/><path d="M183 131v40M163 151h41" stroke="#684838" stroke-width="5"/>
+    </g>
+  </g>
+  <g fill="#bdc98d">
+    <path d="M66 456q15-38 30 0 12-31 25 0 12-23 23 1z"/><path d="M250 458q14-32 28 0 12-22 23 0 13-29 26 1z"/><path d="M1000 453q14-36 29 0 12-26 25 0 14-22 27 0z"/>
+  </g>
+  <g fill="#e9d9b7" opacity=".78"><circle cx="300" cy="419" r="4"/><circle cx="322" cy="431" r="3"/><circle cx="938" cy="423" r="4"/></g>
+</svg>
