@@ -1,4 +1,6 @@
-# Percy Jackson Wiki
+# Demigod Atlas · Percy Jackson Wiki Version 4
+
+[Visit the wiki](https://percy-jackson-wiki.vercel.app/) · [View the design and rubric history](https://percy-jackson-wiki.vercel.app/progress.html)
 
 An unofficial fan-made Percy Jackson reference site built with plain HTML, CSS, and JavaScript. It can be opened locally or deployed as a static site. The story summaries and explanations are written in original wording, with links to official sources.
 
@@ -19,10 +21,10 @@ This site does not need a build command. Connect this repository to Vercel, choo
 - Series hub and reading-order guides for Percy Jackson, Senior Year Adventures, *The Heroes of Olympus*, *The Trials of Apollo*, *Magnus Chase and the Gods of Asgard*, and *The Kane Chronicles*, with plot summaries for released books
 - A TV & Movies hub with separate, source-linked guides to the Disney+ series and both films
 - A landing page for each topic group
-- Character guide for the official Percy Jackson and the Olympians roster, with individual local pages for Percy, Annabeth, Grover, Clarisse, Nico, and Bianca
+- Five character rosters with short biographies and ten local character profiles
 - Places guide listing important locations from the original five books, grouped by book, plus a detailed Camp Half-Blood page
 - Monster page for the Minotaur
 
 ## Editing
 
-Page text lives in the `.html` files. The search list lives in `search.js`; shared colors and layout live in `styles.css`. The site name/title is intentionally not chosen yet. The website is not affiliated with Rick Riordan or his publishers.
+Page text lives in the `.html` files. Edit `entries.js` for search terms, `atlas.js` for search behavior and `atlas.css` for layout. Pushing to main triggers publication through Vercel. The website is not affiliated with Rick Riordan or his publishers.
