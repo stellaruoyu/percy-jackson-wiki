@@ -73,6 +73,14 @@ aside a{display:block;font-size:14px;margin:12px 0;line-height:1.4}
 .character-roster{grid-template-columns:1fr 1fr;padding:0;gap:12px;font-size:16px}
 .character-roster li{margin:0}
 .character-roster a{font-weight:bold}
+.character-roster li{display:flow-root}
+.character-roster .headshot{float:left;width:78px;height:auto;margin:0 16px 8px 0;border-radius:6px}
+.portrait{float:right;width:min(195px,36%);margin:15px 0 20px 26px;text-align:center}
+.portrait img{display:block;width:100%;height:auto;background:#ede6d4;box-shadow:0 4px 14px #09253a24}
+.portrait figcaption{font-size:13px;line-height:1.5;padding-top:10px;color:#425568}
+.portrait~section:first-of-type{clear:both}
+.portrait img[hidden],.headshot[hidden]{display:none}
+@media(max-width:560px){.portrait{float:none;margin:18px auto;width:155px}}
 .sources-section,.source-note{font-size:15px}
 :target:not(main){background:#ffe6a7;scroll-margin-top:30px}
 @media(max-width:1190px){

@@ -1,4 +1,13 @@
 const root = new URL('.', document.currentScript.src)
+for (const image of document.querySelectorAll('.headshot, .portrait img')) {
+  function hideUnavailableArt() {
+    image.hidden = true
+    const link = image.closest('figure')?.querySelector('a')
+    if (link) link.textContent = 'View portrait on Rick Riordan’s site'
+  }
+  image.addEventListener('error', hideUnavailableArt)
+  if (image.complete && !image.naturalWidth) hideUnavailableArt()
+}
 const box = document.querySelector('.lookup')
 const input = box.querySelector('input')
 const list = document.querySelector('#matches')
