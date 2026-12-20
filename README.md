@@ -21,7 +21,7 @@ This site does not need a build command. Connect this repository to Vercel, choo
 - Series hub and reading-order guides for Percy Jackson, Senior Year Adventures, *The Heroes of Olympus*, *The Trials of Apollo*, *Magnus Chase and the Gods of Asgard*, and *The Kane Chronicles*, with plot summaries for released books
 - A TV & Movies hub with separate, source-linked guides to the Disney+ series and both films
 - A landing page for each topic group
-- Five character rosters with short biographies and ten local character profiles
+- Five character rosters with short biographies and 85 local character profiles
 - Places guide listing important locations from the original five books, grouped by book, plus a detailed Camp Half-Blood page
 - Monster page for the Minotaur
 

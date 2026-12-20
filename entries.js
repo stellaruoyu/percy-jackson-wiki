@@ -97,674 +97,674 @@ const entries=[
  ],
  [
   "Annabeth Chase",
-  "characters/index.html#person-16",
-  "PJO",
+  "characters/annabeth-chase.html",
+  "Character",
   ""
  ],
  [
   "Aphrodite",
-  "characters/index.html#person-17",
-  "PJO",
+  "characters/aphrodite.html",
+  "Character",
   ""
  ],
  [
   "Ares",
-  "characters/index.html#person-18",
-  "PJO",
+  "characters/ares.html",
+  "Character",
   ""
  ],
  [
   "Athena",
-  "characters/index.html#person-19",
-  "PJO",
+  "characters/athena.html",
+  "Character",
   ""
  ],
  [
   "Bianca di Angelo",
-  "characters/index.html#person-20",
-  "PJO",
+  "characters/bianca-di-angelo.html",
+  "Character",
   ""
  ],
  [
   "Calypso",
-  "characters/index.html#person-21",
-  "PJO",
+  "characters/calypso.html",
+  "Character",
   ""
  ],
  [
   "Charles Beckendorf",
-  "characters/index.html#person-22",
-  "PJO",
+  "characters/charles-beckendorf.html",
+  "Character",
   ""
  ],
  [
   "Chiron",
-  "characters/index.html#person-23",
-  "PJO",
+  "characters/chiron.html",
+  "Character",
   ""
  ],
  [
   "Clarisse La Rue",
-  "characters/index.html#person-24",
-  "PJO",
+  "characters/clarisse-la-rue.html",
+  "Character",
   ""
  ],
  [
   "Demeter",
-  "characters/index.html#person-25",
-  "PJO",
+  "characters/demeter.html",
+  "Character",
   ""
  ],
  [
   "Ethan Nakamura",
-  "characters/index.html#person-26",
-  "PJO",
+  "characters/ethan-nakamura.html",
+  "Character",
   ""
  ],
  [
   "Grover Underwood",
-  "characters/index.html#person-27",
-  "PJO",
+  "characters/grover-underwood.html",
+  "Character",
   ""
  ],
  [
   "Hera",
-  "characters/index.html#person-28",
-  "PJO",
+  "characters/hera.html",
+  "Character",
   ""
  ],
  [
   "Hephaestus",
-  "characters/index.html#person-29",
-  "PJO",
+  "characters/hephaestus.html",
+  "Character",
   ""
  ],
  [
   "Juniper",
-  "characters/index.html#person-30",
-  "PJO",
+  "characters/juniper.html",
+  "Character",
   ""
  ],
  [
   "Luke Castellan",
-  "characters/index.html#person-31",
-  "PJO",
+  "characters/luke-castellan.html",
+  "Character",
   ""
  ],
  [
   "Nico di Angelo",
-  "characters/index.html#person-32",
-  "PJO",
+  "characters/nico-di-angelo.html",
+  "Character",
   ""
  ],
  [
   "Percy Jackson",
-  "characters/index.html#person-33",
-  "PJO",
+  "characters/percy-jackson.html",
+  "Character",
   ""
  ],
  [
   "Poseidon",
-  "characters/index.html#person-34",
-  "PJO",
+  "characters/poseidon.html",
+  "Character",
   ""
  ],
  [
   "Rachel Elizabeth Dare",
-  "characters/index.html#person-35",
-  "PJO",
+  "characters/rachel-elizabeth-dare.html",
+  "Character",
   ""
  ],
  [
   "Selena Beauregard",
-  "characters/index.html#person-36",
-  "PJO",
-  "silena"
+  "characters/selena-beauregard.html",
+  "Character",
+  "silena beauregard"
  ],
  [
   "Thalia Grace",
-  "characters/index.html#person-37",
-  "PJO",
+  "characters/thalia-grace.html",
+  "Character",
   ""
  ],
  [
   "Travis and Connor Stoll",
-  "characters/index.html#person-38",
-  "PJO",
-  ""
+  "characters/travis-and-connor-stoll.html",
+  "Character",
+  "connor stoll"
  ],
  [
   "Tyson",
-  "characters/index.html#person-39",
-  "PJO",
+  "characters/tyson.html",
+  "Character",
   ""
  ],
  [
   "Will Solace",
-  "characters/index.html#person-40",
-  "PJO",
+  "characters/will-solace.html",
+  "Character",
   ""
  ],
  [
   "Zoë Nightshade",
-  "characters/index.html#person-41",
-  "PJO",
+  "characters/zoe-nightshade.html",
+  "Character",
   ""
  ],
  [
   "Aphrodite",
-  "characters/index.html#person-42",
-  "Heroes of Olympus",
+  "characters/aphrodite.html",
+  "Character",
   ""
  ],
  [
   "Arachne",
-  "characters/index.html#person-43",
-  "Heroes of Olympus",
+  "characters/arachne.html",
+  "Character",
   ""
  ],
  [
   "Athena",
-  "characters/index.html#person-44",
-  "Heroes of Olympus",
+  "characters/athena.html",
+  "Character",
   ""
  ],
  [
   "Calypso",
-  "characters/index.html#person-45",
-  "Heroes of Olympus",
+  "characters/calypso.html",
+  "Character",
   ""
  ],
  [
   "Clarisse La Rue",
-  "characters/index.html#person-46",
-  "Heroes of Olympus",
+  "characters/clarisse-la-rue.html",
+  "Character",
   ""
  ],
  [
   "Coach Gleeson Hedge",
-  "characters/index.html#person-47",
-  "Heroes of Olympus",
-  ""
+  "characters/coach-hedge.html",
+  "Character",
+  "coach hedge"
  ],
  [
   "Chiron",
-  "characters/index.html#person-48",
-  "Heroes of Olympus",
+  "characters/chiron.html",
+  "Character",
   ""
  ],
  [
   "Frank Zhang",
-  "characters/index.html#person-49",
-  "Heroes of Olympus",
+  "characters/frank-zhang.html",
+  "Character",
   ""
  ],
  [
   "Hazel Levesque",
-  "characters/index.html#person-50",
-  "Heroes of Olympus",
+  "characters/hazel-levesque.html",
+  "Character",
   ""
  ],
  [
   "Hephaestus",
-  "characters/index.html#person-51",
-  "Heroes of Olympus",
+  "characters/hephaestus.html",
+  "Character",
   ""
  ],
  [
   "Hera",
-  "characters/index.html#person-52",
-  "Heroes of Olympus",
+  "characters/hera.html",
+  "Character",
   ""
  ],
  [
   "Jason Grace",
-  "characters/index.html#person-53",
-  "Heroes of Olympus",
+  "characters/jason-grace.html",
+  "Character",
   ""
  ],
  [
   "Leo Valdez",
-  "characters/index.html#person-54",
-  "Heroes of Olympus",
+  "characters/leo-valdez.html",
+  "Character",
   ""
  ],
  [
   "Lityerses",
-  "characters/index.html#person-55",
-  "Heroes of Olympus",
+  "characters/lityerses.html",
+  "Character",
   ""
  ],
  [
   "Nico di Angelo",
-  "characters/index.html#person-56",
-  "Heroes of Olympus",
+  "characters/nico-di-angelo.html",
+  "Character",
   ""
  ],
  [
   "Octavian",
-  "characters/index.html#person-57",
-  "Heroes of Olympus",
+  "characters/octavian.html",
+  "Character",
   ""
  ],
  [
   "Percy Jackson",
-  "characters/index.html#person-58",
-  "Heroes of Olympus",
+  "characters/percy-jackson.html",
+  "Character",
   ""
  ],
  [
   "Piper McLean",
-  "characters/index.html#person-59",
-  "Heroes of Olympus",
+  "characters/piper-mclean.html",
+  "Character",
   ""
  ],
  [
   "Rachel Elizabeth Dare",
-  "characters/index.html#person-60",
-  "Heroes of Olympus",
+  "characters/rachel-elizabeth-dare.html",
+  "Character",
   ""
  ],
  [
   "Reyna Avila Ramírez-Arellano",
-  "characters/index.html#person-61",
-  "Heroes of Olympus",
+  "characters/reyna-avila-ramirez-arellano.html",
+  "Character",
   ""
  ],
  [
   "Thalia Grace",
-  "characters/index.html#person-62",
-  "Heroes of Olympus",
+  "characters/thalia-grace.html",
+  "Character",
   ""
  ],
  [
   "Travis and Connor Stoll",
-  "characters/index.html#person-63",
-  "Heroes of Olympus",
-  ""
+  "characters/travis-and-connor-stoll.html",
+  "Character",
+  "connor stoll"
  ],
  [
   "Will Solace",
-  "characters/index.html#person-64",
-  "Heroes of Olympus",
+  "characters/will-solace.html",
+  "Character",
   ""
  ],
  [
   "Agamethus",
-  "characters/index.html#person-65",
-  "Trials of Apollo",
+  "characters/agamethus.html",
+  "Character",
   ""
  ],
  [
   "Aloe Vera",
-  "characters/index.html#person-66",
-  "Trials of Apollo",
+  "characters/aloe-vera.html",
+  "Character",
   ""
  ],
  [
   "Apollo",
-  "characters/index.html#person-67",
-  "Trials of Apollo",
-  ""
+  "characters/apollo.html",
+  "Character",
+  "lester papadopoulos"
  ],
  [
   "Britomartis",
-  "characters/index.html#person-68",
-  "Trials of Apollo",
+  "characters/britomartis.html",
+  "Character",
   ""
  ],
  [
   "Calypso",
-  "characters/index.html#person-69",
-  "Trials of Apollo",
+  "characters/calypso.html",
+  "Character",
   ""
  ],
  [
   "Chiron",
-  "characters/index.html#person-70",
-  "Trials of Apollo",
+  "characters/chiron.html",
+  "Character",
   ""
  ],
  [
   "Coach Gleeson Hedge",
-  "characters/index.html#person-71",
-  "Trials of Apollo",
-  ""
+  "characters/coach-hedge.html",
+  "Character",
+  "coach hedge"
  ],
  [
   "Commodus",
-  "characters/index.html#person-72",
-  "Trials of Apollo",
+  "characters/commodus.html",
+  "Character",
   ""
  ],
  [
   "Daphne",
-  "characters/index.html#person-73",
-  "Trials of Apollo",
+  "characters/daphne.html",
+  "Character",
   ""
  ],
  [
   "Demeter",
-  "characters/index.html#person-74",
-  "Trials of Apollo",
+  "characters/demeter.html",
+  "Character",
   ""
  ],
  [
   "Emmie",
-  "characters/index.html#person-75",
-  "Trials of Apollo",
+  "characters/emmie.html",
+  "Character",
   ""
  ],
  [
   "Georgina",
-  "characters/index.html#person-76",
-  "Trials of Apollo",
+  "characters/georgina.html",
+  "Character",
   ""
  ],
  [
   "Grover Underwood",
-  "characters/index.html#person-77",
-  "Trials of Apollo",
+  "characters/grover-underwood.html",
+  "Character",
   ""
  ],
  [
   "Hyacinthus",
-  "characters/index.html#person-78",
-  "Trials of Apollo",
+  "characters/hyacinthus.html",
+  "Character",
   ""
  ],
  [
   "Jo",
-  "characters/index.html#person-79",
-  "Trials of Apollo",
+  "characters/jo.html",
+  "Character",
   ""
  ],
  [
   "Kayla Knowles",
-  "characters/index.html#person-80",
-  "Trials of Apollo",
+  "characters/kayla-knowles.html",
+  "Character",
   ""
  ],
  [
   "Leo Valdez",
-  "characters/index.html#person-81",
-  "Trials of Apollo",
+  "characters/leo-valdez.html",
+  "Character",
   ""
  ],
  [
   "Lester Papadopoulos",
-  "characters/index.html#person-82",
-  "Trials of Apollo",
-  ""
+  "characters/lester-papadopoulos.html",
+  "Character",
+  "apollo"
  ],
  [
   "Lityerses",
-  "characters/index.html#person-83",
-  "Trials of Apollo",
+  "characters/lityerses.html",
+  "Character",
   ""
  ],
  [
   "Meg McCaffrey",
-  "characters/index.html#person-84",
-  "Trials of Apollo",
+  "characters/meg-mccaffrey.html",
+  "Character",
   ""
  ],
  [
   "Mellie",
-  "characters/index.html#person-85",
-  "Trials of Apollo",
+  "characters/mellie.html",
+  "Character",
   ""
  ],
  [
   "Nero",
-  "characters/index.html#person-86",
-  "Trials of Apollo",
+  "characters/nero.html",
+  "Character",
   ""
  ],
  [
   "Nico di Angelo",
-  "characters/index.html#person-87",
-  "Trials of Apollo",
+  "characters/nico-di-angelo.html",
+  "Character",
   ""
  ],
  [
   "Paolo",
-  "characters/index.html#person-88",
-  "Trials of Apollo",
+  "characters/paolo.html",
+  "Character",
   ""
  ],
  [
   "Peaches",
-  "characters/index.html#person-89",
-  "Trials of Apollo",
+  "characters/peaches.html",
+  "Character",
   ""
  ],
  [
   "Percy Jackson",
-  "characters/index.html#person-90",
-  "Trials of Apollo",
+  "characters/percy-jackson.html",
+  "Character",
   ""
  ],
  [
   "Piper McLean",
-  "characters/index.html#person-91",
-  "Trials of Apollo",
+  "characters/piper-mclean.html",
+  "Character",
   ""
  ],
  [
   "Prickly Pear",
-  "characters/index.html#person-92",
-  "Trials of Apollo",
+  "characters/prickly-pear.html",
+  "Character",
   ""
  ],
  [
   "Rhea",
-  "characters/index.html#person-93",
-  "Trials of Apollo",
+  "characters/rhea.html",
+  "Character",
   ""
  ],
  [
   "Rachel Elizabeth Dare",
-  "characters/index.html#person-94",
-  "Trials of Apollo",
+  "characters/rachel-elizabeth-dare.html",
+  "Character",
   ""
  ],
  [
   "The Germani",
-  "characters/index.html#person-95",
-  "Trials of Apollo",
+  "characters/the-germani.html",
+  "Character",
   ""
  ],
  [
   "Thalia Grace",
-  "characters/index.html#person-96",
-  "Trials of Apollo",
+  "characters/thalia-grace.html",
+  "Character",
   ""
  ],
  [
   "Travis and Connor Stoll",
-  "characters/index.html#person-97",
-  "Trials of Apollo",
-  ""
+  "characters/travis-and-connor-stoll.html",
+  "Character",
+  "connor stoll"
  ],
  [
   "Will Solace",
-  "characters/index.html#person-98",
-  "Trials of Apollo",
+  "characters/will-solace.html",
+  "Character",
   ""
  ],
  [
   "Alex Fierro",
-  "characters/index.html#person-99",
-  "Magnus Chase",
+  "characters/alex-fierro.html",
+  "Character",
   ""
  ],
  [
   "Blitzen",
-  "characters/index.html#person-100",
-  "Magnus Chase",
-  ""
+  "characters/blitzen.html",
+  "Character",
+  "blitz"
  ],
  [
   "Frey",
-  "characters/index.html#person-101",
-  "Magnus Chase",
+  "characters/frey.html",
+  "Character",
   ""
  ],
  [
   "Gunilla",
-  "characters/index.html#person-102",
-  "Magnus Chase",
+  "characters/gunilla.html",
+  "Character",
   ""
  ],
  [
   "Halfborn Gunderson",
-  "characters/index.html#person-103",
-  "Magnus Chase",
+  "characters/halfborn-gunderson.html",
+  "Character",
   ""
  ],
  [
   "Hearthstone",
-  "characters/index.html#person-104",
-  "Magnus Chase",
-  ""
+  "characters/hearthstone.html",
+  "Character",
+  "hearth"
  ],
  [
   "Loki",
-  "characters/index.html#person-105",
-  "Magnus Chase",
+  "characters/loki.html",
+  "Character",
   ""
  ],
  [
   "Magnus Chase",
-  "characters/index.html#person-106",
-  "Magnus Chase",
+  "characters/magnus-chase.html",
+  "Character",
   ""
  ],
  [
   "Mallory Keen",
-  "characters/index.html#person-107",
-  "Magnus Chase",
+  "characters/mallory-keen.html",
+  "Character",
   ""
  ],
  [
   "Natalie Chase",
-  "characters/index.html#person-108",
-  "Magnus Chase",
+  "characters/natalie-chase.html",
+  "Character",
   ""
  ],
  [
   "Samirah Al Abbas",
-  "characters/index.html#person-109",
-  "Magnus Chase",
-  ""
+  "characters/samirah-al-abbas.html",
+  "Character",
+  "sam samirah al-abbas"
  ],
  [
   "Sword of Summer",
-  "characters/index.html#person-110",
-  "Magnus Chase",
-  ""
+  "characters/sword-of-summer.html",
+  "Character",
+  "jack"
  ],
  [
   "Thor",
-  "characters/index.html#person-111",
-  "Magnus Chase",
+  "characters/thor.html",
+  "Character",
   ""
  ],
  [
   "TJ (Thomas Jefferson, Jr.)",
-  "characters/index.html#person-112",
-  "Magnus Chase",
+  "characters/tj-thomas-jefferson-jr.html",
+  "Character",
   ""
  ],
  [
   "Anubis",
-  "characters/index.html#person-113",
-  "Kane Chronicles",
+  "characters/anubis.html",
+  "Character",
   ""
  ],
  [
   "Bast",
-  "characters/index.html#person-114",
-  "Kane Chronicles",
+  "characters/bast.html",
+  "Character",
   ""
  ],
  [
   "Bes",
-  "characters/index.html#person-115",
-  "Kane Chronicles",
+  "characters/bes.html",
+  "Character",
   ""
  ],
  [
   "Carter Kane",
-  "characters/index.html#person-116",
-  "Kane Chronicles",
+  "characters/carter-kane.html",
+  "Character",
   ""
  ],
  [
   "Horus",
-  "characters/index.html#person-117",
-  "Kane Chronicles",
+  "characters/horus.html",
+  "Character",
   ""
  ],
  [
   "Isis",
-  "characters/index.html#person-118",
-  "Kane Chronicles",
+  "characters/isis.html",
+  "Character",
   ""
  ],
  [
   "Khufu",
-  "characters/index.html#person-119",
-  "Kane Chronicles",
+  "characters/khufu.html",
+  "Character",
   ""
  ],
  [
   "Ra",
-  "characters/index.html#person-120",
-  "Kane Chronicles",
+  "characters/ra.html",
+  "Character",
   ""
  ],
  [
   "Sadie Kane",
-  "characters/index.html#person-121",
-  "Kane Chronicles",
+  "characters/sadie-kane.html",
+  "Character",
   ""
  ],
  [
   "Set",
-  "characters/index.html#person-122",
-  "Kane Chronicles",
+  "characters/set.html",
+  "Character",
   ""
  ],
  [
   "Setne",
-  "characters/index.html#person-123",
-  "Kane Chronicles",
+  "characters/setne.html",
+  "Character",
   ""
  ],
  [
   "Tawaret",
-  "characters/index.html#person-124",
-  "Kane Chronicles",
+  "characters/tawaret.html",
+  "Character",
   ""
  ],
  [
   "Thoth",
-  "characters/index.html#person-125",
-  "Kane Chronicles",
+  "characters/thoth.html",
+  "Character",
   ""
  ],
  [
   "Walt Stone",
-  "characters/index.html#person-126",
-  "Kane Chronicles",
+  "characters/walt-stone.html",
+  "Character",
   ""
  ],
  [
   "Zia Rashid",
-  "characters/index.html#person-127",
-  "Kane Chronicles",
+  "characters/zia-rashid.html",
+  "Character",
   ""
  ],
  [
